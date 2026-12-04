@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
+import 'core/app_info.dart';
 import 'core/app_scope.dart';
 import 'factory/page_factory.dart';
 import 'factory/repository_factory.dart';
@@ -23,7 +24,7 @@ class BolinApp extends StatelessWidget {
     return AppScope(
       viewModels: viewModels,
       child: MaterialApp(
-        title: 'Bolão',
+        title: AppInfo.name,
         debugShowCheckedModeBanner: false,
         theme: AppTheme.darkTheme,
         locale: const Locale('pt', 'BR'),

@@ -1,6 +1,6 @@
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
+import '../core/app_info.dart';
 import '../core/formatters.dart';
 import '../factory/avatar_factory.dart';
 import '../factory/page_factory.dart';
@@ -48,12 +48,6 @@ class PoolsView extends StatelessWidget {
               ),
             ),
             const Divider(height: 1),
-            if (kDebugMode)
-              ListTile(
-                leading: const Icon(Icons.palette_outlined),
-                title: const Text('Design System'),
-                onTap: () => Navigator.pop(sheetContext, 'ds'),
-              ),
             ListTile(
               leading: const Icon(Icons.logout, color: AppColors.error),
               title: Text(
@@ -70,9 +64,7 @@ class PoolsView extends StatelessWidget {
     );
 
     if (!context.mounted) return;
-    if (action == 'ds') {
-      PageFactory.toDesignSystem(context);
-    } else if (action == 'logout') {
+    if (action == 'logout') {
       await vm.signOut();
       if (context.mounted) PageFactory.toLogin(context);
     }
@@ -198,7 +190,7 @@ class _PoolList extends StatelessWidget {
           ..._section('Encerrados', closed),
         ],
         const SizedBox(height: AppSpacing.large),
-        const Text('Seu palpite. Sua torcida.', style: AppTextStyles.caption),
+        const Text(AppInfo.tagline, style: AppTextStyles.caption),
       ],
     );
   }

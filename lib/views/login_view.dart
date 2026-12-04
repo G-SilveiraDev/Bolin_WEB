@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
 
+import '../core/app_info.dart';
 import '../factory/button_factory.dart';
 import '../factory/input_factory.dart';
+import '../factory/logo_factory.dart';
 import '../factory/page_factory.dart';
-import '../theme/app_colors.dart';
 import '../theme/app_spacing.dart';
 import '../theme/app_text_styles.dart';
 import '../viewmodels/auth_view_model.dart';
@@ -33,10 +34,12 @@ class LoginView extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                const _Logo(),
-                const SizedBox(height: AppSpacing.xSmall),
-                const Text('Seu palpite. Sua torcida.',
-                    style: AppTextStyles.bodySmall),
+                Align(
+                  alignment: Alignment.centerLeft,
+                  child: LogoFactory.full(size: 40),
+                ),
+                const SizedBox(height: AppSpacing.small),
+                const Text(AppInfo.tagline, style: AppTextStyles.bodySmall),
                 const SizedBox(height: AppSpacing.huge),
                 const Text('Bem-vindo de volta',
                     style: AppTextStyles.headingMedium),
@@ -92,7 +95,7 @@ class LoginView extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    const Text('Novo no bolão?',
+                    const Text('Novo no ${AppInfo.name}?',
                         style: AppTextStyles.bodySmall),
                     ButtonFactory.text(
                       text: 'Criar conta',
@@ -106,28 +109,6 @@ class LoginView extends StatelessWidget {
             ),
           ),
         ),
-      ),
-    );
-  }
-}
-
-class _Logo extends StatelessWidget {
-  const _Logo();
-
-  @override
-  Widget build(BuildContext context) {
-    return Text.rich(
-      TextSpan(
-        text: 'bolão',
-        style: AppTextStyles.headingLarge,
-        children: [
-          TextSpan(
-            text: '.',
-            style: AppTextStyles.headingLarge.copyWith(
-              color: AppColors.primary,
-            ),
-          ),
-        ],
       ),
     );
   }

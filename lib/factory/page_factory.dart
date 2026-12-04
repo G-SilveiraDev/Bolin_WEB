@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 import '../models/pool.dart';
-import '../screens/design_system_showcase.dart';
 import '../views/close_pool_view.dart';
 import '../views/create_pool_view.dart';
 import '../views/forgot_password_view.dart';
@@ -49,7 +48,4 @@ class PageFactory {
   /// Retorna true se o bolão foi encerrado.
   static Future<bool?> toClosePool(BuildContext context, String poolId) =>
       Navigator.of(context).push<bool>(_route(ClosePoolView(poolId: poolId)));
-
-  static Future<void> toDesignSystem(BuildContext context) =>
-      Navigator.of(context).push<void>(_route(const DesignSystemShowcase()));
 }

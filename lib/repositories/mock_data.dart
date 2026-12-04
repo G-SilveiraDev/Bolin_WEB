@@ -77,67 +77,67 @@ class MockData {
       // Prazo encerrado, Rafael é o organizador: fluxo "Encerrar Bolão".
       Pool(
         id: 'p1',
-        title: 'Final do Campeonato',
-        description: 'Palmeiras × Santos. Acerte o placar exato no tempo '
-            'regulamentar. O organizador confirma o vencedor após o '
-            'apito final.',
+        title: 'Grande Final',
+        description: 'Equipe Azul × Equipe Laranja. Acerte o resultado '
+            'exato da disputa. O organizador confirma o vencedor após o '
+            'resultado oficial.',
         deadline: now.subtract(const Duration(hours: 2)),
         organizerId: rafael.id,
         organizerName: rafael.name,
         createdAt: now.subtract(const Duration(days: 7)),
         bets: bets('p1', [
-          (marina, 'Palmeiras 2 × 1 Santos', 50.0),
-          (lucas, 'Palmeiras 1 × 0 Santos', 40.0),
-          (beatriz, 'Palmeiras 0 × 1 Santos', 35.0),
-          (rafael, 'Palmeiras 2 × 0 Santos', 25.0),
+          (marina, 'Azul 2 × 1 Laranja', 50.0),
+          (lucas, 'Azul 1 × 0 Laranja', 40.0),
+          (beatriz, 'Azul 0 × 1 Laranja', 35.0),
+          (rafael, 'Azul 2 × 0 Laranja', 25.0),
         ]),
       ),
       // Aberto, Rafael ainda não apostou: fluxo "Fazer aposta".
       Pool(
         id: 'p2',
-        title: 'Clássico de domingo',
-        description: 'Flamengo × Fluminense. Acerte o placar exato em '
-            '90 minutos.',
+        title: 'Prêmio da Música',
+        description: 'Qual álbum vence a categoria principal? Palpite no '
+            'grande vencedor da noite.',
         deadline: at(2, 18),
         organizerId: marina.id,
         organizerName: marina.name,
         createdAt: now.subtract(const Duration(days: 4)),
         bets: bets('p2', [
-          (marina, 'Flamengo 2 × 1 Fluminense', 50.0),
-          (lucas, 'Flamengo 1 × 1 Fluminense', 45.0),
-          (beatriz, 'Flamengo 0 × 2 Fluminense', 40.0),
-          (pedro, 'Flamengo 3 × 1 Fluminense', 40.0),
-          (ana, 'Flamengo 1 × 0 Fluminense', 35.0),
-          (carla, 'Flamengo 2 × 2 Fluminense', 30.0),
+          (marina, 'Álbum Aurora', 50.0),
+          (lucas, 'Álbum Maré', 45.0),
+          (beatriz, 'Álbum Neon', 40.0),
+          (pedro, 'Álbum Aurora', 40.0),
+          (ana, 'Álbum Horizonte', 35.0),
+          (carla, 'Álbum Maré', 30.0),
         ]),
       ),
       // Aberto, Rafael organiza e já apostou: edição de aposta.
       Pool(
         id: 'p3',
-        title: 'Grande Prêmio do Brasil',
-        description: 'Quem cruza a linha primeiro? Aposte na equipe '
-            'vencedora da corrida.',
+        title: 'Corrida de Kart do Grupo',
+        description: 'Quem cruza a linha primeiro? Palpite no piloto '
+            'vencedor da corrida.',
         deadline: at(9, 14),
         organizerId: rafael.id,
         organizerName: rafael.name,
         createdAt: now.subtract(const Duration(days: 2)),
         bets: bets('p3', [
-          (rafael, 'Equipe Vermelha', 40.0),
-          (marina, 'Equipe Prata', 40.0),
-          (lucas, 'Equipe Laranja', 40.0),
-          (beatriz, 'Equipe Vermelha', 40.0),
-          (pedro, 'Equipe Azul', 40.0),
-          (ana, 'Equipe Prata', 40.0),
-          (carla, 'Equipe Verde', 40.0),
-          (joao, 'Equipe Laranja', 40.0),
+          (rafael, 'Kart 7', 40.0),
+          (marina, 'Kart 3', 40.0),
+          (lucas, 'Kart 12', 40.0),
+          (beatriz, 'Kart 7', 40.0),
+          (pedro, 'Kart 5', 40.0),
+          (ana, 'Kart 3', 40.0),
+          (carla, 'Kart 9', 40.0),
+          (joao, 'Kart 12', 40.0),
         ]),
       ),
       // Encerrado.
       Pool(
         id: 'p4',
-        title: 'Final da Copa Regional',
-        description: 'Corinthians × São Paulo. Placar exato no tempo '
-            'regulamentar.',
+        title: 'Bolão do Bebê',
+        description: 'Qual será o peso do bebê ao nascer? Vence o palpite '
+            'mais próximo.',
         deadline: now.subtract(const Duration(days: 12)),
         organizerId: lucas.id,
         organizerName: lucas.name,
@@ -145,9 +145,9 @@ class MockData {
         status: PoolStatus.closed,
         winnerBetId: 'p4-b1',
         bets: bets('p4', [
-          (lucas, 'Corinthians 1 × 0 São Paulo', 30.0),
-          (rafael, 'Corinthians 2 × 1 São Paulo', 30.0),
-          (joao, 'Corinthians 0 × 0 São Paulo', 30.0),
+          (lucas, '3,1 kg', 30.0),
+          (rafael, '3,4 kg', 30.0),
+          (joao, '3,8 kg', 30.0),
         ]),
       ),
     ];

@@ -76,7 +76,7 @@ class CreatePoolView extends StatelessWidget {
                       const SizedBox(height: AppSpacing.xLarge),
                       InputFactory.text(
                         label: 'Título do evento',
-                        hint: 'Ex.: Final do Campeonato',
+                        hint: 'Ex.: Grande Final',
                         labelAbove: true,
                         onChanged: vm.setTitle,
                         errorText: vm.titleError,
@@ -85,8 +85,8 @@ class CreatePoolView extends StatelessWidget {
                       const SizedBox(height: AppSpacing.componentGap),
                       InputFactory.multiline(
                         label: 'Descrição / Regras',
-                        hint: 'Ex.: Palmeiras × Santos. Acerte o placar '
-                            'exato no tempo regulamentar.',
+                        hint: 'Ex.: Quem vence a disputa? O palpite '
+                            'exato leva o prêmio.',
                         labelAbove: true,
                         onChanged: vm.setDescription,
                         errorText: vm.descriptionError,

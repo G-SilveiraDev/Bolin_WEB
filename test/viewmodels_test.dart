@@ -32,7 +32,7 @@ void main() {
     expect(vm.pool!.totalPrize, 240);
 
     vm
-      ..setPrediction('Flamengo 1 × 0 Fluminense')
+      ..setPrediction('Álbum Aurora')
       ..setAmount('20,00');
     expect(await vm.placeBet(), isTrue);
     expect(vm.pool!.totalPrize, 260);
@@ -75,10 +75,10 @@ void main() {
 
     vm
       ..setTitle('Rodada final')
-      ..setDescription('Grêmio × Inter. Placar exato.')
+      ..setDescription('Quem vence a final? Palpite exato leva.')
       ..setDeadline(now.add(const Duration(days: 1)));
     final pool = await vm.submit();
     expect(pool, isNotNull);
-    expect(pool!.summary, 'Grêmio × Inter');
+    expect(pool!.summary, 'Quem vence a final?');
   });
 }

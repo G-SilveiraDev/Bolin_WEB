@@ -14,7 +14,9 @@ void main() {
     expect(copy.id, pool.id);
     expect(copy.bets.length, pool.bets.length);
     expect(copy.totalPrize, 150);
-    expect(copy.summary, 'Palmeiras × Santos');
+    expect(copy.summary, 'Equipe Azul × Equipe Laranja');
+    expect(MockData.pools(now)[1].summary,
+        'Qual álbum vence a categoria principal?');
   });
 
   test('regras de prazo', () {

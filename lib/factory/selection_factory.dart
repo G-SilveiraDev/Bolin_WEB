@@ -28,14 +28,15 @@ class SelectionFactory {
     );
   }
 
-  static SelectionComponent match({
-    required String teamName,
+  /// Opção genérica de palpite (qualquer tipo de evento).
+  static SelectionComponent option({
+    required String label,
     required bool isSelected,
     VoidCallback? onTap,
   }) {
     return create(
-      title: teamName,
-      icon: Icons.sports_soccer,
+      title: label,
+      icon: Icons.how_to_vote_outlined,
       isSelected: isSelected,
       onTap: onTap,
     );

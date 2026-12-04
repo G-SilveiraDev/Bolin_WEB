@@ -205,7 +205,7 @@ class _BetForm extends StatelessWidget {
               flex: 3,
               child: InputFactory.text(
                 label: 'Seu palpite',
-                hint: 'Ex.: Palmeiras 2 × 1',
+                hint: 'Digite seu palpite',
                 labelAbove: true,
                 initialValue: vm.initialPrediction,
                 onChanged: vm.setPrediction,

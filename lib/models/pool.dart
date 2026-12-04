@@ -99,11 +99,11 @@ class Pool {
   }
 
   /// Primeira frase da descrição, usada como subtítulo
-  /// (ex.: "Palmeiras × Santos").
+  /// (ex.: "Equipe Azul × Equipe Laranja" ou "Quem vence a disputa?").
   String get summary {
     final firstLine = description.trim().split('\n').first.trim();
-    final end = firstLine.indexOf('. ');
-    var text = end > 0 ? firstLine.substring(0, end) : firstLine;
+    final match = RegExp(r'^(.+?[.?!])(?=\s|$)').firstMatch(firstLine);
+    var text = match?.group(1) ?? firstLine;
     if (text.endsWith('.')) text = text.substring(0, text.length - 1);
     return text;
   }
