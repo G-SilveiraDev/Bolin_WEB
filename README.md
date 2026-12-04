@@ -2,6 +2,11 @@
 
 Bolin é um app de bolões entre amigos para qualquer evento ou disputa, como competições, premiações, corridas ou apostas do grupo. Feito em Flutter/Dart, com arquitetura MVVM, sobre o Design System Bolin.
 
+## Links Repositório teste/ URL da aplicação
+
+Repositório teste: https://github.com/G-SilveiraDev/Teste_Bolin_app.git
+URL da aplicação: https://bolin-46027.web.app/
+
 ## Executar
 
 ```sh
